@@ -2,6 +2,7 @@
 # adaptive-Lasso covariate selection in a CJS model
 
 # Load packages
+library(here)
 library(Rcpp)
 library(RcppArmadillo)
 
